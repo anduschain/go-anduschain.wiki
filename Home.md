@@ -1,5 +1,5 @@
 ### 앤드어스체인 백서
-[앤드어스체인 백서 -링크](https://www.anduschain.io/githubData/%EC%95%A4%EB%93%9C%EC%96%B4%EC%8A%A4%EC%B2%B4%EC%9D%B8_%EB%B0%B1%EC%84%9Cver0.90.pdf)
+[앤드어스체인 백서 -링크](https://www.anduschain.io/githubData/%EC%95%A4%EB%93%9C%EC%96%B4%EC%8A%A4%EC%B2%B4%EC%9D%B8_%EB%B0%B1%EC%84%9Cver0.91.pdf)
 
 
 ### 합의 알고리즘
