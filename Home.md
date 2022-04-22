@@ -1,6 +1,6 @@
-### 앤드어스체인 백서
-[앤드어스체인 백서 -링크](https://www.anduschain.io/githubData/%EC%95%A4%EB%93%9C%EC%96%B4%EC%8A%A4%EC%B2%B4%EC%9D%B8_%EB%B0%B1%EC%84%9Cver0.91.pdf)
+### AndusChain WhitePaper
+[AndusChain WhitePaper - Link](https://www.anduschain.io/wp-content/pdf/AndUsChain_whtepaper_ENG.pdf)
 
 
-### 합의 알고리즘
-[합의 알고리즘 - 링크](https://www.anduschain.io/githubData/%EA%B3%B5%EC%A0%95%ED%95%9C%ED%95%A9%EC%9D%98%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98_deb%ED%95%A9%EC%9D%98%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98ver0.95.pdf)
+### Consensus Algorithm
+[Consensus Algorithm - Link](https://www.anduschain.io/wp-content/pdf/Fair_Deb_Consensus.pdf)
