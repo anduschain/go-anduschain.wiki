@@ -4,7 +4,6 @@
    method: deb_genVrfKey  
    params: []  
    result: private key for VRF  
-  
 2. Generate VRF index & Proof  
    method: deb_vrfProof  
    params: [ "message" ]  
@@ -15,7 +14,6 @@
     &emsp;"X": X value of PublicKey,  
     &emsp;"Y": Y value of PublicKey  
     &ensp;}  
-  
 3. Verification of VRF (Get index)  
    method: "deb_vrfVerify"  
    params:  
