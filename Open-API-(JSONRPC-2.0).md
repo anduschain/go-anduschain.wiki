@@ -1,6 +1,6 @@
 # JSONRPC
 ## VRF
-1. VRF Key Generation  
+1. VRF Key Generation (use ECDSA P256) 
    method: deb_genVrfKey  
    params: []  
    result: sprivate key for VRF  
