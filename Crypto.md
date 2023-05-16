@@ -1,5 +1,5 @@
 # VRF
-## JSON-RPC
+### JSON-RPC
 1. VRF Key Generation (use ECDSA P256)  
    method: deb_genVrfKey  
    params: []  
@@ -26,10 +26,10 @@
     &emsp;Y value of PublicKey  
     &ensp;]  
   result: hexa string of random index
-## SmartContract  
+### SmartContract  
  Will be supported by Ulsan Hard Fork  
   
-  
+#  
 # ZkSNARK
-## SmartContract
+### SmartContract
  refer to [Zokrates](https://zokrates.github.io/)  
