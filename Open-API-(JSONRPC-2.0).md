@@ -3,7 +3,7 @@
 1. VRF Key Generation (use ECDSA P256)  
    method: deb_genVrfKey  
    params: []  
-   result: sprivate key for VRF  
+   result: private key for VRF  
   
 2. Generate VRF index & Proof  
    method: deb_vrfProof  
