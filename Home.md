@@ -7,4 +7,4 @@
 
 
 ### One Page Intro.
-[Open Page Intro. - ENG](https://www.anduschain.io/wp-content/pdf/AndUsChain_onepage_ENG.pdf)
+[One Page Intro. - ENG](https://www.anduschain.io/wp-content/pdf/AndUsChain_onepage_ENG.pdf)
